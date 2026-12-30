@@ -1,0 +1,11 @@
+# Private messages: never commit
+data/*.csv
+
+# Python tools and temporary files
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+
+# macOS
+.DS_Store
