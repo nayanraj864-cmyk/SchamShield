@@ -32,6 +32,14 @@ git log -1 --oneline
 
 The documents and the empty Python project are ready. There is no app or detection code yet.
 
+## Languages
+
+| Language | Used for | Status |
+|---|---|---|
+| Python | Testing the scam rules | In use. Only the setup and one test exist so far |
+| Dart (Flutter) | The mobile app | Planned, from Step 13 |
+| Kotlin | Reading Android notifications | Planned, after the Flutter setup |
+
 ## Set up and check the code
 
 These commands were tested on a Mac with Python 3.13. Run them in this `ScamShield` folder.

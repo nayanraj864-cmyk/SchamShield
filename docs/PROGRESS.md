@@ -2,6 +2,12 @@
 
 Add the newest entry first. Keep planned work separate from completed work.
 
+## 30 Dec 2026 — Step 01: Project setup
+- Completed: Python folders, an empty `rules.json`, `pytest`, `ruff` and `.gitignore`. The project is on GitHub.
+- Evidence: 1 test passed, the lint check passed, and Git ignores `data/messages.csv`.
+- Still untested: Setup on another computer or on Windows. No scam rule exists yet.
+- Next action: Step 02 in `docs/PROMPTS.md`. Nayan also collects messages in `data/messages.csv`.
+
 ## 30 Dec 2026 — Plan the project
 - Completed: First drafts of the ten project documents and the build prompts.
 - Evidence: The files in this folder. Nothing has been committed to Git yet.
